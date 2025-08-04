@@ -1,0 +1,6 @@
+@TASK_UPSK_HostAddress = http://localhost:5016
+
+GET {{TASK_UPSK_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
